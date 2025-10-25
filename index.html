@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Social — Demo (Light)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Mini Social (Demo)</h1>
+      <div id="userArea" class="user-area"></div>
+    </header>
+
+    <main id="main">
+      <section id="authSection" class="card">
+        <h2>Đăng ký / Đăng nhập</h2>
+        <div class="row">
+          <input id="email" placeholder="Email" />
+          <input id="password" type="password" placeholder="Mật khẩu" />
+        </div>
+        <div class="row">
+          <input id="name" placeholder="Tên hiển thị (tùy chọn)" />
+        </div>
+        <div class="row actions">
+          <button id="btnRegister">Đăng ký</button>
+          <button id="btnLogin">Đăng nhập</button>
+          <button id="btnGuest">Vào như khách</button>
+        </div>
+        <div id="authMsg" class="muted"></div>
+      </section>
+
+      <section id="feedSection" class="card hidden">
+        <h2>Bảng tin</h2>
+        <div class="new-post">
+          <input id="postTitle" placeholder="Tiêu đề" />
+          <textarea id="postBody" placeholder="Viết gì đó..."></textarea>
+          <div class="row actions">
+            <button id="btnPost">Đăng bài</button>
+            <button id="btnRefresh">Làm mới</button>
+            <button id="btnLogout">Đăng xuất</button>
+          </div>
+        </div>
+        <div id="posts" class="posts"></div>
+      </section>
+
+      <section id="about" class="card small muted">
+        <strong>Lưu ý:</strong> Đây là bản demo **không cần backend**. Dữ liệu lưu trên trình duyệt (localStorage).
+      </section>
+    </main>
+
+    <footer>
+      <div class="muted">Mini Social — Demo • Bạn có thể deploy lên Vercel bằng cách upload thư mục này</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
